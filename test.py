@@ -9,7 +9,7 @@ NC = "\033[0m"
 
 DIVIDER = "-----------------------"
 
-YEARS = ["2023","2024"]
+YEARS = ["2023","2024", "2025"]
 
 def benchmark_year(year):
    
